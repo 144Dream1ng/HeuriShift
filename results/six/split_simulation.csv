@@ -1,0 +1,15 @@
+﻿condition,method,trials,all_three_ge5,all_three_ge8,all_three_ge10,all_three_ge12,all_three_ge15
+c20t2,random,1000,982,506,54,0,0
+c20t2,stratified,1000,1000,1000,62,0,0
+c20t4,random,1000,912,337,0,0,0
+c20t4,stratified,1000,1000,613,0,0,0
+c24t2,random,1000,990,745,485,110,0
+c24t2,stratified,1000,1000,1000,1000,147,0
+c24t4,random,1000,840,209,51,0,0
+c24t4,stratified,1000,1000,349,62,0,0
+c26t2,random,1000,994,825,623,270,90
+c26t2,stratified,1000,1000,1000,1000,475,147
+c26t4,random,1000,874,469,109,58,0
+c26t4,stratified,1000,1000,1000,147,62,0
+all,random,1000,1000,994,880,473,90
+all,stratified,1000,1000,1000,1000,1000,147

@@ -1,0 +1,30 @@
+{
+  "states_checked": 7310112,
+  "components": 1000,
+  "sample_rows": 139750,
+  "sampled_components": 720,
+  "overlaps": 0,
+  "distance12": {
+    "train": {
+      "largest": [
+        "630305",
+        1903
+      ],
+      "total": 10750
+    },
+    "validation": {
+      "largest": [
+        "630412",
+        4004
+      ],
+      "total": 5632
+    },
+    "test": {
+      "largest": [
+        "630079",
+        560
+      ],
+      "total": 992
+    }
+  }
+}

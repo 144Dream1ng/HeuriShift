@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.freebuff/
+.pytest_cache/
+scratch/
+outputs/

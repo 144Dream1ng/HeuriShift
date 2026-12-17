@@ -1,0 +1,13 @@
+﻿panel,algorithm,baseline,less,equal,more,both_optimal,resnet_matched,base_matched
+max,GBFS,H2,41,45,2,70,221,1005
+max,GBFS,H4,19,63,6,71,229,345
+max,A*,H2,53,34,1,88,10046,32435
+max,A*,H4,28,52,8,88,10046,11229
+max,IDA*,H2,52,34,2,69,2241,26381
+max,IDA*,H4,16,55,17,69,2241,9539
+random,GBFS,H2,11,77,0,85,144,350
+random,GBFS,H4,2,84,2,86,153,151
+random,A*,H2,12,76,0,88,1107,2857
+random,A*,H4,5,82,1,88,1107,1665
+random,IDA*,H2,12,75,1,83,141,634
+random,IDA*,H4,2,82,4,83,141,138

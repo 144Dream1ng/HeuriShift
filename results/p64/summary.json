@@ -1,0 +1,63 @@
+{
+  "components": 100,
+  "duplicate_to_first": {},
+  "component_max_dist": {
+    "0": 48,
+    "1": 28,
+    "2": 7,
+    "3": 14,
+    "4": 2,
+    "5": 1
+  },
+  "states": 17091,
+  "distance_counts": {
+    "0": 8405,
+    "1": 5133,
+    "2": 2999,
+    "3": 525,
+    "4": 27,
+    "5": 2
+  },
+  "mismatches": 0,
+  "directed_edges": 158460,
+  "forward_expanded": 244141,
+  "forward_max_visited": 657,
+  "queue_max": {
+    "discover": 584,
+    "reverse": 894,
+    "forward": 429
+  },
+  "compute_seconds": {
+    "generate": 0.024027299998806484,
+    "discover": 0.09811389999845233,
+    "reverse": 0.0924601000012899,
+    "forward": 2.808061600004976
+  },
+  "hdf5_bytes": 495509,
+  "stages": {
+    "discover": {
+      "wall_s": 0.13327749999984917,
+      "rss_start": 23994368,
+      "peak_before": 23994368,
+      "peak_rss": 24530944,
+      "peak_minus_start": 536576,
+      "output_bytes": 158718
+    },
+    "reverse": {
+      "wall_s": 0.11703110000007655,
+      "rss_start": 23851008,
+      "peak_before": 23851008,
+      "peak_rss": 24698880,
+      "peak_minus_start": 847872,
+      "output_bytes": 222596
+    },
+    "check": {
+      "wall_s": 3.5779767000001357,
+      "rss_start": 24023040,
+      "peak_before": 24023040,
+      "peak_rss": 25444352,
+      "peak_minus_start": 1421312,
+      "output_bytes": 943033
+    }
+  }
+}

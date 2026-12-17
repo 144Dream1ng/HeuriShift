@@ -1,0 +1,47 @@
+{
+  "initial_1000": {
+    "seeds": 1000,
+    "states": 7307870,
+    "max_distance": 35,
+    "arcs": 88637542,
+    "states_ge12": 57617,
+    "states_ge20": 9617
+  },
+  "selected": {
+    "seeds": 1000,
+    "states": 7310112,
+    "max_distance": 35,
+    "arcs": 88731270,
+    "states_ge12": 57617,
+    "states_ge20": 9617
+  },
+  "train": {
+    "seeds": 800,
+    "states": 5907765,
+    "max_distance": 35,
+    "arcs": 72076566,
+    "states_ge12": 39079,
+    "states_ge20": 8870
+  },
+  "validation": {
+    "seeds": 100,
+    "states": 631923,
+    "max_distance": 27,
+    "arcs": 7442992,
+    "states_ge12": 14571,
+    "states_ge20": 735
+  },
+  "test": {
+    "seeds": 100,
+    "states": 770424,
+    "max_distance": 20,
+    "arcs": 9211712,
+    "states_ge12": 3967,
+    "states_ge20": 12
+  },
+  "sample_size": 139750,
+  "per_distance": 10750,
+  "bytes": 17399388,
+  "sha256": "6bae20a0f98ea660a9aea4d3f22ddc06498e8491b0431e10d6ca34a00a995a4c",
+  "script_sha256": "a59c84336cfc3aaf132f16c9dc5b8ffd8abfdceac74cd72333862521439ec886"
+}

@@ -1,0 +1,43 @@
+{
+  "edges": 7442992,
+  "violations": 45685,
+  "witnesses": {
+    "over": {
+      "seed": "630031",
+      "key": 32455232,
+      "h": 4,
+      "d": 3,
+      "board": [
+        "JAA.BB",
+        "JCCDDK",
+        "EERR.K",
+        ".FFFGG",
+        "...HHH",
+        "II...."
+      ]
+    },
+    "edge": {
+      "seed": "630031",
+      "key": 32455232,
+      "h": 4,
+      "next_key": 32455207,
+      "next_h": 2,
+      "board": [
+        "JAA.BB",
+        "JCCDDK",
+        "EERR.K",
+        ".FFFGG",
+        "...HHH",
+        "II...."
+      ],
+      "after": [
+        "JAABB.",
+        "JCCDDK",
+        "EERR.K",
+        ".FFFGG",
+        "...HHH",
+        "II...."
+      ]
+    }
+  }
+}

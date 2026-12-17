@@ -1,0 +1,4 @@
+{"seed": 631000, "key": 10025403, "distance": 1, "forward_distance": 1, "seconds": 8.600000001024455e-05, "path": [10025403, 10025404], "visited": 9, "expanded": 1, "queue_max": 8}
+{"seed": 631001, "key": 96687903, "distance": 1, "forward_distance": 1, "seconds": 5.199999986871262e-05, "path": [96687903, 96687904], "visited": 5, "expanded": 1, "queue_max": 4}
+{"seed": 631002, "key": 64004812, "distance": 4, "forward_distance": 4, "seconds": 0.0032296999997925013, "path": [64004812, 64004312, 62754312, 94004312, 94004314], "visited": 291, "expanded": 142, "queue_max": 149}
+{"seed": 631003, "key": 138900695, "distance": 7, "forward_distance": 7, "seconds": 0.06285539999998946, "path": [138900695, 138900690, 138900670, 138900870, 138901870, 141401870, 128901870, 128901874], "visited": 5619, "expanded": 2841, "queue_max": 2778}

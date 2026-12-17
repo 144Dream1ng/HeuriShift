@@ -1,0 +1,35 @@
+{
+  "n": 6,
+  "cells": 20,
+  "trucks": 4,
+  "cars": 4,
+  "lengths": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+  ],
+  "M": 160000,
+  "seed_start": 610000,
+  "count": 100,
+  "assumed_V_and_Q": 100000,
+  "estimated_bytes": {
+    "discover": 10100000,
+    "reverse": 13700000,
+    "forward": 17700000
+  },
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "h5py": "3.16.0",
+  "numpy": "2.5.5",
+  "psutil": "7.2.2",
+  "sha256": {
+    "puzzle.py": "d8f81559cf0b989b4f2b04a7a7ca859a81b280258fb174c150eb01de32eebdcd",
+    "search.py": "1b20336969fd92f5c18ee2d060c1b614e14a40317fa66478f1582b4dd739d7b3",
+    "pilot.py": "d15de9c28d8cfea53bb6d17a5a409ec903872ba6c1ff14ec03b980d99fd096ac",
+    "six.py": "22e6a27b300bf3f98b2856d2d4db60d8809eca49c9a766128b7318f832dca552"
+  }
+}

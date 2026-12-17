@@ -1,0 +1,7 @@
+{
+  "threads": 1,
+  "cache": false,
+  "engine": "ONNX Runtime CPU",
+  "script_sha256": "2cdbac127b2ae517c2ee7d8fc8a5625971f1f3d717103388ba15b4b6a757016b",
+  "panel_sha256": "cb5806703d37701db936d1ddcef38cc2504a2f2338339c0353e718bb828b4b67"
+}

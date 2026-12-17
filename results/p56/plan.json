@@ -1,0 +1,27 @@
+{
+  "seed_start": 20261217,
+  "count": 100,
+  "n": 5,
+  "lengths": [
+    3,
+    3,
+    2,
+    2,
+    2
+  ],
+  "occupancy": 0.56,
+  "M": 2304,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "psutil": "7.2.2",
+  "estimated_bytes_at_V_Q_equal_M": {
+    "discover": 232704,
+    "reverse": 315648,
+    "check_single_search": 370944
+  },
+  "sha256": {
+    "puzzle.py": "d8f81559cf0b989b4f2b04a7a7ca859a81b280258fb174c150eb01de32eebdcd",
+    "search.py": "1b20336969fd92f5c18ee2d060c1b614e14a40317fa66478f1582b4dd739d7b3",
+    "pilot.py": "d15de9c28d8cfea53bb6d17a5a409ec903872ba6c1ff14ec03b980d99fd096ac"
+  }
+}

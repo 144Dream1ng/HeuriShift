@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="540" viewBox="0 0 1240 540">
+<rect width="1240" height="540" fill="#f5f7fa"/>
+<style>text{font-family:"Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums}</style>
+<text x="28" y="49" font-size="25" fill="#12253e" font-weight="700" text-anchor="start">6×6 러시 아워   /   ResNet 학습과 검증 오차</text>
+<rect x="24" y="78" width="585" height="436" rx="14" fill="white"/>
+<text x="48" y="117" font-size="20" fill="#12253e" font-weight="700" text-anchor="start">학습 회차별 평균제곱오차 (MSE)</text>
+<line x1="427.1304347826087" y1="184" x2="427.1304347826087" y2="425" stroke="#7d8daa" stroke-dasharray="4 3"/>
+<line x1="80" y1="425.0" x2="579.0" y2="425.0" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="70" y="430.0" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">0</text>
+<line x1="80" y1="364.75" x2="579.0" y2="364.75" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="70" y="369.75" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">0.75</text>
+<line x1="80" y1="304.5" x2="579.0" y2="304.5" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="70" y="309.5" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">1.5</text>
+<line x1="80" y1="244.25" x2="579.0" y2="244.25" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="70" y="249.25" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">2.25</text>
+<line x1="80" y1="184.0" x2="579.0" y2="184.0" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="70" y="189.0" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">3</text>
+<text x="80.0" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">1</text>
+<text x="145.08695652173913" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">4</text>
+<text x="231.8695652173913" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">8</text>
+<text x="318.6521739130435" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">12</text>
+<text x="405.4347826086956" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">16</text>
+<text x="492.2173913043478" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">20</text>
+<text x="579.0" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">24</text>
+<rect x="52" y="143" width="18" height="4" rx="2" fill="#205bb5"/>
+<text x="77" y="150" font-size="14" fill="#205bb5" font-weight="700" text-anchor="start">학습</text>
+<polyline points="80.00,207.68 101.70,380.66 123.39,396.91 145.09,403.83 166.78,408.52 188.48,410.27 210.17,412.49 231.87,413.29 253.57,414.46 275.26,415.09 296.96,416.76 318.65,417.37 340.35,418.95 362.04,419.28 383.74,420.03 405.43,420.17 427.13,420.80 448.83,420.94 470.52,420.93 492.22,421.22 513.91,421.61 535.61,421.81 557.30,422.07 579.00,421.88" stroke="#205bb5" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<circle cx="80.0" cy="207.67699254621346" r="2.1" fill="#205bb5"><title>학습 · 1 · 2.7053</title></circle>
+<circle cx="101.69565217391305" cy="380.6559550909362" r="2.1" fill="#205bb5"><title>학습 · 2 · 0.5520</title></circle>
+<circle cx="123.3913043478261" cy="396.9120504341831" r="2.1" fill="#205bb5"><title>학습 · 3 · 0.3496</title></circle>
+<circle cx="145.08695652173913" cy="403.8334712749702" r="2.1" fill="#205bb5"><title>학습 · 4 · 0.2635</title></circle>
+<circle cx="166.7826086956522" cy="408.5176988250969" r="2.1" fill="#205bb5"><title>학습 · 5 · 0.2052</title></circle>
+<circle cx="188.47826086956522" cy="410.2702828991503" r="2.1" fill="#205bb5"><title>학습 · 6 · 0.1834</title></circle>
+<circle cx="210.17391304347825" cy="412.48842576494485" r="2.1" fill="#205bb5"><title>학습 · 7 · 0.1557</title></circle>
+<circle cx="231.8695652173913" cy="413.2912325395051" r="2.1" fill="#205bb5"><title>학습 · 8 · 0.1458</title></circle>
+<circle cx="253.56521739130434" cy="414.46337594569917" r="2.1" fill="#205bb5"><title>학습 · 9 · 0.1312</title></circle>
+<circle cx="275.2608695652174" cy="415.0854686475104" r="2.1" fill="#205bb5"><title>학습 · 10 · 0.1234</title></circle>
+<circle cx="296.95652173913044" cy="416.7649020316227" r="2.1" fill="#205bb5"><title>학습 · 11 · 0.1025</title></circle>
+<circle cx="318.6521739130435" cy="417.3709346908542" r="2.1" fill="#205bb5"><title>학습 · 12 · 0.0950</title></circle>
+<circle cx="340.3478260869565" cy="418.94901449295617" r="2.1" fill="#205bb5"><title>학습 · 13 · 0.0753</title></circle>
+<circle cx="362.04347826086956" cy="419.27872392805233" r="2.1" fill="#205bb5"><title>학습 · 14 · 0.0712</title></circle>
+<circle cx="383.7391304347826" cy="420.0317209372205" r="2.1" fill="#205bb5"><title>학습 · 15 · 0.0618</title></circle>
+<circle cx="405.4347826086956" cy="420.16636897640876" r="2.1" fill="#205bb5"><title>학습 · 16 · 0.0602</title></circle>
+<circle cx="427.1304347826087" cy="420.80036763239787" r="2.1" fill="#205bb5"><title>학습 · 17 · 0.0523</title></circle>
+<circle cx="448.82608695652175" cy="420.9390732055009" r="2.1" fill="#205bb5"><title>학습 · 18 · 0.0506</title></circle>
+<circle cx="470.5217391304348" cy="420.9308065695811" r="2.1" fill="#205bb5"><title>학습 · 19 · 0.0507</title></circle>
+<circle cx="492.2173913043478" cy="421.2249890056649" r="2.1" fill="#205bb5"><title>학습 · 20 · 0.0470</title></circle>
+<circle cx="513.9130434782609" cy="421.61002416191485" r="2.1" fill="#205bb5"><title>학습 · 21 · 0.0422</title></circle>
+<circle cx="535.608695652174" cy="421.81105228831245" r="2.1" fill="#205bb5"><title>학습 · 22 · 0.0397</title></circle>
+<circle cx="557.304347826087" cy="422.0702609489136" r="2.1" fill="#205bb5"><title>학습 · 23 · 0.0365</title></circle>
+<circle cx="579.0" cy="421.8816204264032" r="2.1" fill="#205bb5"><title>학습 · 24 · 0.0388</title></circle>
+<rect x="223" y="143" width="18" height="4" rx="2" fill="#bf4b15"/>
+<text x="248" y="150" font-size="14" fill="#bf4b15" font-weight="700" text-anchor="start">검증 표본</text>
+<polyline points="80.00,315.65 101.70,342.49 123.39,355.81 145.09,348.00 166.78,359.10 188.48,344.73 210.17,356.69 231.87,358.85 253.57,359.23 275.26,358.61 296.96,358.16 318.65,360.06 340.35,357.62 362.04,360.62 383.74,352.84 405.43,355.66 427.13,360.91 448.83,355.09 470.52,359.30 492.22,359.50 513.91,357.41 535.61,359.19 557.30,357.90 579.00,358.24" stroke="#bf4b15" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<circle cx="80.0" cy="315.65124547481537" r="2.1" fill="#bf4b15"><title>검증 표본 · 1 · 1.3612</title></circle>
+<circle cx="101.69565217391305" cy="342.485977768898" r="2.1" fill="#bf4b15"><title>검증 표본 · 2 · 1.0271</title></circle>
+<circle cx="123.3913043478261" cy="355.8140145142873" r="2.1" fill="#bf4b15"><title>검증 표본 · 3 · 0.8612</title></circle>
+<circle cx="145.08695652173913" cy="347.9986495176951" r="2.1" fill="#bf4b15"><title>검증 표본 · 4 · 0.9585</title></circle>
+<circle cx="166.7826086956522" cy="359.10275477170944" r="2.1" fill="#bf4b15"><title>검증 표본 · 5 · 0.8203</title></circle>
+<circle cx="188.47826086956522" cy="344.73325192928314" r="2.1" fill="#bf4b15"><title>검증 표본 · 6 · 0.9992</title></circle>
+<circle cx="210.17391304347825" cy="356.69245541095734" r="2.1" fill="#bf4b15"><title>검증 표본 · 7 · 0.8503</title></circle>
+<circle cx="231.8695652173913" cy="358.85242559512454" r="2.1" fill="#bf4b15"><title>검증 표본 · 8 · 0.8234</title></circle>
+<circle cx="253.56521739130434" cy="359.22719154755276" r="2.1" fill="#bf4b15"><title>검증 표본 · 9 · 0.8187</title></circle>
+<circle cx="275.2608695652174" cy="358.6086706717809" r="2.1" fill="#bf4b15"><title>검증 표본 · 10 · 0.8264</title></circle>
+<circle cx="296.95652173913044" cy="358.1594858964284" r="2.1" fill="#bf4b15"><title>검증 표본 · 11 · 0.8320</title></circle>
+<circle cx="318.6521739130435" cy="360.0561795035998" r="2.1" fill="#bf4b15"><title>검증 표본 · 12 · 0.8084</title></circle>
+<circle cx="340.3478260869565" cy="357.6185105641683" r="2.1" fill="#bf4b15"><title>검증 표본 · 13 · 0.8388</title></circle>
+<circle cx="362.04347826086956" cy="360.62201058864594" r="2.1" fill="#bf4b15"><title>검증 표본 · 14 · 0.8014</title></circle>
+<circle cx="383.7391304347826" cy="352.8389997283618" r="2.1" fill="#bf4b15"><title>검증 표본 · 15 · 0.8983</title></circle>
+<circle cx="405.4347826086956" cy="355.6648799975713" r="2.1" fill="#bf4b15"><title>검증 표본 · 16 · 0.8631</title></circle>
+<circle cx="427.1304347826087" cy="360.91111971934635" r="4.5" fill="#bf4b15"><title>검증 표본 · 17 · 0.7978</title></circle>
+<circle cx="448.82608695652175" cy="355.09023376305896" r="2.1" fill="#bf4b15"><title>검증 표본 · 18 · 0.8702</title></circle>
+<circle cx="470.5217391304348" cy="359.3007436990738" r="2.1" fill="#bf4b15"><title>검증 표본 · 19 · 0.8178</title></circle>
+<circle cx="492.2173913043478" cy="359.5035112897555" r="2.1" fill="#bf4b15"><title>검증 표본 · 20 · 0.8153</title></circle>
+<circle cx="513.9130434782609" cy="357.41469434897107" r="2.1" fill="#bf4b15"><title>검증 표본 · 21 · 0.8413</title></circle>
+<circle cx="535.608695652174" cy="359.189924677213" r="2.1" fill="#bf4b15"><title>검증 표본 · 22 · 0.8192</title></circle>
+<circle cx="557.304347826087" cy="357.9029224316279" r="2.1" fill="#bf4b15"><title>검증 표본 · 23 · 0.8352</title></circle>
+<circle cx="579.0" cy="358.2384918530782" r="2.1" fill="#bf4b15"><title>검증 표본 · 24 · 0.8311</title></circle>
+<text x="48" y="488" font-size="14" fill="#43536a" font-weight="400" text-anchor="start">검증 표본 32,768개  ·  최소 MSE 0.798  ·  17회차 선택</text>
+<rect x="631" y="78" width="585" height="436" rx="14" fill="white"/>
+<text x="655" y="117" font-size="20" fill="#12253e" font-weight="700" text-anchor="start">실제 최단거리별 평균절대오차 (MAE)</text>
+<rect x="918.0185185185185" y="184" width="267.9814814814815" height="241" fill="#fff4e6"/>
+<text x="927.2592592592592" y="206" font-size="13" fill="#9b530b" font-weight="700" text-anchor="start">학습 범위 밖</text>
+<line x1="687" y1="425.0" x2="1186.0" y2="425.0" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="677" y="430.0" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">0</text>
+<line x1="687" y1="364.75" x2="1186.0" y2="364.75" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="677" y="369.75" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">6</text>
+<line x1="687" y1="304.5" x2="1186.0" y2="304.5" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="677" y="309.5" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">12</text>
+<line x1="687" y1="244.25" x2="1186.0" y2="244.25" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="677" y="249.25" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">18</text>
+<line x1="687" y1="184.0" x2="1186.0" y2="184.0" stroke="#dde4ed" stroke-dasharray="none"/>
+<text x="677" y="189.0" font-size="13" fill="#43536a" font-weight="400" text-anchor="end">24</text>
+<text x="687.0" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">0</text>
+<text x="742.4444444444445" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">3</text>
+<text x="797.8888888888889" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">6</text>
+<text x="853.3333333333334" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">9</text>
+<text x="908.7777777777778" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">12</text>
+<text x="964.2222222222222" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">15</text>
+<text x="1019.6666666666667" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">18</text>
+<text x="1075.111111111111" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">21</text>
+<text x="1130.5555555555557" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">24</text>
+<text x="1186.0" y="449" font-size="13" fill="#43536a" font-weight="400" text-anchor="middle">27</text>
+<rect x="659" y="143" width="18" height="4" rx="2" fill="#007b6a"/>
+<text x="684" y="150" font-size="14" fill="#007b6a" font-weight="700" text-anchor="start">H4</text>
+<polyline points="687.00,425.00 705.48,425.00 723.96,425.00 742.44,425.00 760.93,424.27 779.41,422.17 797.89,419.17 816.37,415.53 834.85,412.48 853.33,409.55 871.81,404.14 890.30,395.30 908.78,386.34 927.26,377.12 945.74,368.65 964.22,358.75 982.70,345.48 1001.19,322.62 1019.67,306.09 1038.15,296.43 1056.63,287.51 1075.11,276.85 1093.59,266.79 1112.07,256.35 1130.56,244.37 1149.04,233.58 1167.52,226.84 1186.00,215.80" stroke="#007b6a" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<circle cx="687.0" cy="425.0" r="2.1" fill="#007b6a"><title>H4 · 0 · 0.0000</title></circle>
+<circle cx="705.4814814814815" cy="425.0" r="2.1" fill="#007b6a"><title>H4 · 1 · 0.0000</title></circle>
+<circle cx="723.9629629629629" cy="425.0" r="2.1" fill="#007b6a"><title>H4 · 2 · 0.0000</title></circle>
+<circle cx="742.4444444444445" cy="425.0" r="2.1" fill="#007b6a"><title>H4 · 3 · 0.0000</title></circle>
+<circle cx="760.9259259259259" cy="424.26741123616887" r="2.1" fill="#007b6a"><title>H4 · 4 · 0.0730</title></circle>
+<circle cx="779.4074074074074" cy="422.16776453965707" r="2.1" fill="#007b6a"><title>H4 · 5 · 0.2820</title></circle>
+<circle cx="797.8888888888889" cy="419.16534752244763" r="2.1" fill="#007b6a"><title>H4 · 6 · 0.5810</title></circle>
+<circle cx="816.3703703703704" cy="415.5256883622417" r="2.1" fill="#007b6a"><title>H4 · 7 · 0.9435</title></circle>
+<circle cx="834.8518518518518" cy="412.4758637236084" r="2.1" fill="#007b6a"><title>H4 · 8 · 1.2472</title></circle>
+<circle cx="853.3333333333334" cy="409.54634951043" r="2.1" fill="#007b6a"><title>H4 · 9 · 1.5390</title></circle>
+<circle cx="871.8148148148148" cy="404.1378614961759" r="2.1" fill="#007b6a"><title>H4 · 10 · 2.0776</title></circle>
+<circle cx="890.2962962962963" cy="395.29821733906374" r="2.1" fill="#007b6a"><title>H4 · 11 · 2.9579</title></circle>
+<circle cx="908.7777777777778" cy="386.3363739938447" r="2.1" fill="#007b6a"><title>H4 · 12 · 3.8503</title></circle>
+<circle cx="927.2592592592592" cy="377.12308189475436" r="2.1" fill="#007b6a"><title>H4 · 13 · 4.7678</title></circle>
+<circle cx="945.7407407407408" cy="368.646585741038" r="2.1" fill="#007b6a"><title>H4 · 14 · 5.6120</title></circle>
+<circle cx="964.2222222222222" cy="358.7544578659764" r="2.1" fill="#007b6a"><title>H4 · 15 · 6.5971</title></circle>
+<circle cx="982.7037037037037" cy="345.48085585585585" r="2.1" fill="#007b6a"><title>H4 · 16 · 7.9189</title></circle>
+<circle cx="1001.1851851851852" cy="322.6186594202899" r="2.1" fill="#007b6a"><title>H4 · 17 · 10.1957</title></circle>
+<circle cx="1019.6666666666667" cy="306.0855263157895" r="2.1" fill="#007b6a"><title>H4 · 18 · 11.8421</title></circle>
+<circle cx="1038.1481481481483" cy="296.43080357142856" r="2.1" fill="#007b6a"><title>H4 · 19 · 12.8036</title></circle>
+<circle cx="1056.6296296296296" cy="287.51462765957444" r="2.1" fill="#007b6a"><title>H4 · 20 · 13.6915</title></circle>
+<circle cx="1075.111111111111" cy="276.8519444444445" r="2.1" fill="#007b6a"><title>H4 · 21 · 14.7533</title></circle>
+<circle cx="1093.5925925925926" cy="266.7866950757576" r="2.1" fill="#007b6a"><title>H4 · 22 · 15.7557</title></circle>
+<circle cx="1112.0740740740741" cy="256.3514957264957" r="2.1" fill="#007b6a"><title>H4 · 23 · 16.7949</title></circle>
+<circle cx="1130.5555555555557" cy="244.36813725490197" r="2.1" fill="#007b6a"><title>H4 · 24 · 17.9882</title></circle>
+<circle cx="1149.037037037037" cy="233.58072916666666" r="2.1" fill="#007b6a"><title>H4 · 25 · 19.0625</title></circle>
+<circle cx="1167.5185185185185" cy="226.84444444444443" r="2.1" fill="#007b6a"><title>H4 · 26 · 19.7333</title></circle>
+<circle cx="1186.0" cy="215.79861111111111" r="2.1" fill="#007b6a"><title>H4 · 27 · 20.8333</title></circle>
+<rect x="830" y="143" width="18" height="4" rx="2" fill="#205bb5"/>
+<text x="855" y="150" font-size="14" fill="#205bb5" font-weight="700" text-anchor="start">ResNet 원출력</text>
+<polyline points="687.00,424.49 705.48,424.15 723.96,423.60 742.44,421.77 760.93,419.48 779.41,418.15 797.89,416.87 816.37,414.99 834.85,414.19 853.33,414.41 871.81,414.90 890.30,413.52 908.78,409.89 927.26,404.25 945.74,398.15 964.22,390.42 982.70,376.03 1001.19,342.74 1019.67,315.52 1038.15,302.99 1056.63,296.23 1075.11,289.32 1093.59,283.11 1112.07,275.33 1130.56,264.11 1149.04,241.99 1167.52,236.33 1186.00,228.46" stroke="#205bb5" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<circle cx="687.0" cy="424.49123315106226" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 0 · 0.0507</title></circle>
+<circle cx="705.4814814814815" cy="424.14903158450085" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 1 · 0.0847</title></circle>
+<circle cx="723.9629629629629" cy="423.60343039330064" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 2 · 0.1391</title></circle>
+<circle cx="742.4444444444445" cy="421.7665366705314" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 3 · 0.3220</title></circle>
+<circle cx="760.9259259259259" cy="419.4754641774515" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 4 · 0.5502</title></circle>
+<circle cx="779.4074074074074" cy="418.1489428152205" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 5 · 0.6823</title></circle>
+<circle cx="797.8888888888889" cy="416.8730849685829" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 6 · 0.8093</title></circle>
+<circle cx="816.3703703703704" cy="414.9864062678878" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 7 · 0.9972</title></circle>
+<circle cx="834.8518518518518" cy="414.18640502065193" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 8 · 1.0769</title></circle>
+<circle cx="853.3333333333334" cy="414.41488025718604" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 9 · 1.0541</title></circle>
+<circle cx="871.8148148148148" cy="414.9009603156386" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 10 · 1.0057</title></circle>
+<circle cx="890.2962962962963" cy="413.52453548909114" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 11 · 1.1428</title></circle>
+<circle cx="908.7777777777778" cy="409.8882815207418" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 12 · 1.5049</title></circle>
+<circle cx="927.2592592592592" cy="404.25488662233585" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 13 · 2.0659</title></circle>
+<circle cx="945.7407407407408" cy="398.14771522452816" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 14 · 2.6741</title></circle>
+<circle cx="964.2222222222222" cy="390.4201095089818" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 15 · 3.4436</title></circle>
+<circle cx="982.7037037037037" cy="376.03104329334724" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 16 · 4.8766</title></circle>
+<circle cx="1001.1851851851852" cy="342.7360772661109" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 17 · 8.1923</title></circle>
+<circle cx="1019.6666666666667" cy="315.51685823264876" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 18 · 10.9029</title></circle>
+<circle cx="1038.1481481481483" cy="302.9856334034176" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 19 · 12.1508</title></circle>
+<circle cx="1056.6296296296296" cy="296.23354455955484" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 20 · 12.8232</title></circle>
+<circle cx="1075.111111111111" cy="289.3175233099196" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 21 · 13.5119</title></circle>
+<circle cx="1093.5925925925926" cy="283.1100956740027" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 22 · 14.1301</title></circle>
+<circle cx="1112.0740740740741" cy="275.3290284184309" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 23 · 14.9050</title></circle>
+<circle cx="1130.5555555555557" cy="264.10564396848866" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 24 · 16.0227</title></circle>
+<circle cx="1149.037037037037" cy="241.9855267815292" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 25 · 18.2255</title></circle>
+<circle cx="1167.5185185185185" cy="236.32898472679986" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 26 · 18.7888</title></circle>
+<circle cx="1186.0" cy="228.4644167357021" r="2.1" fill="#205bb5"><title>ResNet 원출력 · 27 · 19.5720</title></circle>
+<rect x="1001" y="143" width="18" height="4" rx="2" fill="#bf4b15"/>
+<text x="1026" y="150" font-size="14" fill="#bf4b15" font-weight="700" text-anchor="start">ResNet 탐색용</text>
+<polyline points="687.00,425.00 705.48,424.96 723.96,424.68 742.44,422.97 760.93,420.29 779.41,418.77 797.89,417.29 816.37,415.29 834.85,414.45 853.33,414.61 871.81,415.15 890.30,413.94 908.78,410.43 927.26,404.66 945.74,398.02 964.22,390.36 982.70,376.26 1001.19,342.70 1019.67,315.86 1038.15,302.89 1056.63,296.38 1075.11,289.37 1093.59,282.88 1112.07,275.28 1130.56,264.22 1149.04,241.11 1167.52,236.55 1186.00,227.51" stroke="#bf4b15" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+<circle cx="687.0" cy="425.0" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 0 · 0.0000</title></circle>
+<circle cx="705.4814814814815" cy="424.9649026859939" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 1 · 0.0035</title></circle>
+<circle cx="723.9629629629629" cy="424.6770829810976" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 2 · 0.0322</title></circle>
+<circle cx="742.4444444444445" cy="422.97486013043925" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 3 · 0.2017</title></circle>
+<circle cx="760.9259259259259" cy="420.2879268276106" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 4 · 0.4693</title></circle>
+<circle cx="779.4074074074074" cy="418.76551580937104" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 5 · 0.6209</title></circle>
+<circle cx="797.8888888888889" cy="417.2925950559805" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 6 · 0.7675</title></circle>
+<circle cx="816.3703703703704" cy="415.2859851737363" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 7 · 0.9674</title></circle>
+<circle cx="834.8518518518518" cy="414.4543226167626" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 8 · 1.0502</title></circle>
+<circle cx="853.3333333333334" cy="414.6142063998865" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 9 · 1.0343</title></circle>
+<circle cx="871.8148148148148" cy="415.14673458413" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 10 · 0.9812</title></circle>
+<circle cx="890.2962962962963" cy="413.94344701696014" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 11 · 1.1011</title></circle>
+<circle cx="908.7777777777778" cy="410.42603278882575" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 12 · 1.4513</title></circle>
+<circle cx="927.2592592592592" cy="404.6578996747561" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 13 · 2.0258</title></circle>
+<circle cx="945.7407407407408" cy="398.02208734617443" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 14 · 2.6866</title></circle>
+<circle cx="964.2222222222222" cy="390.3610152430256" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 15 · 3.4495</title></circle>
+<circle cx="982.7037037037037" cy="376.2572072072072" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 16 · 4.8541</title></circle>
+<circle cx="1001.1851851851852" cy="342.7019927536232" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 17 · 8.1957</title></circle>
+<circle cx="1019.6666666666667" cy="315.86293859649123" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 18 · 10.8684</title></circle>
+<circle cx="1038.1481481481483" cy="302.8861607142857" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 19 · 12.1607</title></circle>
+<circle cx="1056.6296296296296" cy="296.38120567375887" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 20 · 12.8085</title></circle>
+<circle cx="1075.111111111111" cy="289.3705555555556" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 21 · 13.5067</title></circle>
+<circle cx="1093.5925925925926" cy="282.87618371212125" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 22 · 14.1534</title></circle>
+<circle cx="1112.0740740740741" cy="275.2761752136752" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 23 · 14.9103</title></circle>
+<circle cx="1130.5555555555557" cy="264.2151960784314" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 24 · 16.0118</title></circle>
+<circle cx="1149.037037037037" cy="241.11197916666666" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 25 · 18.3125</title></circle>
+<circle cx="1167.5185185185185" cy="236.5513888888889" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 26 · 18.7667</title></circle>
+<circle cx="1186.0" cy="227.51388888888889" r="2.1" fill="#bf4b15"><title>ResNet 탐색용 · 27 · 19.6667</title></circle>
+<text x="655" y="488" font-size="14" fill="#43536a" font-weight="400" text-anchor="start">가로축은 실제 이동 횟수  ·  세로축은 오차의 평균 크기(회)</text>
+</svg>

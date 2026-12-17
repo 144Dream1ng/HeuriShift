@@ -1,0 +1,65 @@
+{
+  "components": 97,
+  "duplicate_to_first": {
+    "20261286": 20261285,
+    "20261289": 20261288,
+    "20261295": 20261250
+  },
+  "component_max_dist": {
+    "0": 46,
+    "1": 32,
+    "2": 14,
+    "3": 4,
+    "4": 1
+  },
+  "states": 13331,
+  "distance_counts": {
+    "0": 6475,
+    "1": 5467,
+    "2": 1286,
+    "3": 100,
+    "4": 3
+  },
+  "mismatches": 0,
+  "directed_edges": 126630,
+  "forward_expanded": 69959,
+  "forward_max_visited": 240,
+  "queue_max": {
+    "discover": 433,
+    "reverse": 840,
+    "forward": 145
+  },
+  "compute_seconds": {
+    "generate": 0.015990599999895494,
+    "discover": 0.06368849999944359,
+    "reverse": 0.05886260000124821,
+    "forward": 0.5923381000038717
+  },
+  "hdf5_bytes": 439796,
+  "stages": {
+    "discover": {
+      "wall_s": 0.08796270000016193,
+      "rss_start": 23867392,
+      "peak_before": 23867392,
+      "peak_rss": 24293376,
+      "peak_minus_start": 425984,
+      "output_bytes": 129213
+    },
+    "reverse": {
+      "wall_s": 0.07782019999990553,
+      "rss_start": 24002560,
+      "peak_before": 24002560,
+      "peak_rss": 24616960,
+      "peak_minus_start": 614400,
+      "output_bytes": 179803
+    },
+    "check": {
+      "wall_s": 1.0447529000000486,
+      "rss_start": 23928832,
+      "peak_before": 23928832,
+      "peak_rss": 25092096,
+      "peak_minus_start": 1163264,
+      "output_bytes": 738110
+    }
+  }
+}

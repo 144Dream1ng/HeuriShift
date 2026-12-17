@@ -1,0 +1,23 @@
+{
+  "panel_seed": 660000,
+  "order_seed": 660001,
+  "algorithms": [
+    "GBFS",
+    "A*",
+    "IDA*"
+  ],
+  "heuristics": [
+    "H0",
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+  ],
+  "priority_tie": "FIFO",
+  "duplicate": "reopen iff strictly smaller g",
+  "ida": "best g within iteration, fixed move order, smallest exceeded f",
+  "sha256": {
+    "solvers.py": "ed45dcef71f604536ee512b080485d409196fb1268fc0571036724fb67fc5ed7",
+    "bench.py": "4eaec2e893bcfa7720cd6a54304836da055de1d26a58a8b075d077836e169b89"
+  }
+}

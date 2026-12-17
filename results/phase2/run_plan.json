@@ -1,0 +1,27 @@
+{
+  "seed_start": 630000,
+  "count": 1000,
+  "cells": 26,
+  "trucks": 2,
+  "jobs": 5,
+  "parts": [
+    "part0",
+    "part1",
+    "part2",
+    "part3",
+    "part4"
+  ],
+  "sha256": {
+    "verify_six.py": "ae55477f4626f575ac5aeebed74d2ab73f0fc902af4615ba4038e4a91d24f445",
+    "phase2.py": "61cdc672e14a6d62638c35c309fd37c416e015c02d3e97097cd7bef3a233200d",
+    "analyze_six.py": "541ca1dfad8ed093f791b55ab35db8fd95b31df9eeb36be506ca58b0a180cdf8"
+  },
+  "split_seed": 640000,
+  "sample_seed": 650000,
+  "ratio": [
+    8,
+    1,
+    1
+  ],
+  "split": "Group by component. Sort by descending maximum distance with shuffled ties, shuffle each block of ten and assign 8/1/1. Remove pilot duplicates first."
+}

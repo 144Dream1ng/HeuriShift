@@ -1,0 +1,26 @@
+{
+  "seed": 670000,
+  "epochs": 24,
+  "batch": 1024,
+  "validation_seed": 670001,
+  "validation_size": 32768,
+  "lr": 0.003,
+  "weight_decay": 0.0001,
+  "loss": "MSE",
+  "schedule": "cosine by epoch",
+  "optimizer": "AdamW",
+  "torch": "2.6.0+cu124",
+  "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "width": 32,
+  "blocks": 4,
+  "parameters": 94577,
+  "data": "6bae20a0f98ea660a9aea4d3f22ddc06498e8491b0431e10d6ca34a00a995a4c",
+  "hashes": {
+    "train_resnet.py": "32752f7cc00a22948e8165351ae9deb41a072da9b635699fc1cfe8aa15077aee",
+    "resnet.py": "734aa33062956684bc1e4715266ee3f50923f9386a0537b9d19c5feef8db47c7",
+    "dataset.py": "a59c84336cfc3aaf132f16c9dc5b8ffd8abfdceac74cd72333862521439ec886",
+    "solvers.py": "ed45dcef71f604536ee512b080485d409196fb1268fc0571036724fb67fc5ed7"
+  },
+  "selection": "min unmodified MSE on fixed uniform validation rows",
+  "search": "goal zero; nonnegative nearest integer (half up); FIFO and IDA* per phase 3"
+}

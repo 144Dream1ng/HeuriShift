@@ -1,0 +1,5 @@
+{
+  "sha256": "ae55477f4626f575ac5aeebed74d2ab73f0fc902af4615ba4038e4a91d24f445",
+  "certificate": "all states and edges using Reference",
+  "forward": "maximum distance, then minimum key per component"
+}

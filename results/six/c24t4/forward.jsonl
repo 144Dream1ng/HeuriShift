@@ -1,0 +1,100 @@
+{"seed": 610000, "key": 1421637, "distance": 3, "forward_distance": 3, "seconds": 0.0013251000000309432, "path": [1421637, 1421632, 621632, 621634], "visited": 411, "expanded": 122, "queue_max": 289}
+{"seed": 610001, "key": 2412104, "distance": 0, "forward_distance": 0, "seconds": 1.990000009755022e-05, "path": [2412104], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610002, "key": 2105432, "distance": 1, "forward_distance": 1, "seconds": 5.810000016026606e-05, "path": [2105432, 2105434], "visited": 23, "expanded": 2, "queue_max": 21}
+{"seed": 610003, "key": 496968, "distance": 1, "forward_distance": 1, "seconds": 7.49000000723754e-05, "path": [496968, 496969], "visited": 8, "expanded": 1, "queue_max": 7}
+{"seed": 610004, "key": 3027018, "distance": 1, "forward_distance": 1, "seconds": 2.8100000008635106e-05, "path": [3027018, 3027019], "visited": 7, "expanded": 1, "queue_max": 6}
+{"seed": 610005, "key": 3524295, "distance": 9, "forward_distance": 9, "seconds": 0.0007249999998748535, "path": [3524295, 3524290, 3324290, 3324265, 124265, 124290, 124390, 126390, 726390, 726394], "visited": 103, "expanded": 79, "queue_max": 24}
+{"seed": 610006, "key": 995500, "distance": 5, "forward_distance": 5, "seconds": 0.002985100000159946, "path": [995500, 996125, 999250, 1599250, 799250, 799254], "visited": 504, "expanded": 257, "queue_max": 247}
+{"seed": 610007, "key": 911950, "distance": 6, "forward_distance": 6, "seconds": 0.0006588999999621592, "path": [911950, 911970, 911870, 3911870, 3911875, 3831875, 3831879], "visited": 168, "expanded": 74, "queue_max": 94}
+{"seed": 610008, "key": 21029, "distance": 0, "forward_distance": 0, "seconds": 7.999999979801942e-06, "path": [21029], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610009, "key": 1204060, "distance": 4, "forward_distance": 4, "seconds": 0.014974500000107582, "path": [1204060, 1202060, 1402060, 602060, 602064], "visited": 2733, "expanded": 1176, "queue_max": 1558}
+{"seed": 610010, "key": 1236230, "distance": 5, "forward_distance": 5, "seconds": 0.0053829000000860106, "path": [1236230, 1236330, 1276330, 1436330, 636330, 636334], "visited": 653, "expanded": 411, "queue_max": 242}
+{"seed": 610011, "key": 3206205, "distance": 1, "forward_distance": 1, "seconds": 7.26999999187683e-05, "path": [3206205, 3206209], "visited": 40, "expanded": 4, "queue_max": 36}
+{"seed": 610012, "key": 3052908, "distance": 1, "forward_distance": 1, "seconds": 2.859999995052931e-05, "path": [3052908, 3052909], "visited": 13, "expanded": 1, "queue_max": 12}
+{"seed": 610013, "key": 3060483, "distance": 1, "forward_distance": 1, "seconds": 3.689999994094251e-05, "path": [3060483, 3060484], "visited": 7, "expanded": 1, "queue_max": 6}
+{"seed": 610014, "key": 3202093, "distance": 1, "forward_distance": 1, "seconds": 2.1900000092500704e-05, "path": [3202093, 3202094], "visited": 5, "expanded": 1, "queue_max": 4}
+{"seed": 610015, "key": 2040092, "distance": 3, "forward_distance": 3, "seconds": 0.0006269000000429514, "path": [2040092, 2200092, 3000092, 3000094], "visited": 137, "expanded": 64, "queue_max": 75}
+{"seed": 610016, "key": 151158, "distance": 1, "forward_distance": 1, "seconds": 2.599999993435631e-05, "path": [151158, 151159], "visited": 6, "expanded": 1, "queue_max": 5}
+{"seed": 610017, "key": 3004354, "distance": 0, "forward_distance": 0, "seconds": 1.0500000144020305e-05, "path": [3004354], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610018, "key": 735650, "distance": 6, "forward_distance": 6, "seconds": 0.0009926999998697283, "path": [735650, 735250, 3135250, 3135275, 3135575, 3071575, 3071579], "visited": 157, "expanded": 95, "queue_max": 62}
+{"seed": 610019, "key": 3901034, "distance": 0, "forward_distance": 0, "seconds": 8.399999842367833e-06, "path": [3901034], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610020, "key": 1376018, "distance": 2, "forward_distance": 2, "seconds": 0.0008060000000114087, "path": [1376018, 576018, 576019], "visited": 273, "expanded": 76, "queue_max": 197}
+{"seed": 610021, "key": 550328, "distance": 3, "forward_distance": 3, "seconds": 0.0009009999998852436, "path": [550328, 537828, 3537828, 3537829], "visited": 141, "expanded": 64, "queue_max": 78}
+{"seed": 610022, "key": 2007420, "distance": 6, "forward_distance": 6, "seconds": 0.002083399999946778, "path": [2007420, 2007500, 2015500, 2047500, 2207500, 3007500, 3007504], "visited": 301, "expanded": 223, "queue_max": 81}
+{"seed": 610023, "key": 2201062, "distance": 2, "forward_distance": 2, "seconds": 0.00016869999990376527, "path": [2201062, 3001062, 3001064], "visited": 49, "expanded": 18, "queue_max": 31}
+{"seed": 610024, "key": 1086802, "distance": 3, "forward_distance": 3, "seconds": 0.003945799999883093, "path": [1086802, 926802, 126802, 126804], "visited": 804, "expanded": 293, "queue_max": 515}
+{"seed": 610025, "key": 214283, "distance": 1, "forward_distance": 1, "seconds": 2.599999993435631e-05, "path": [214283, 214284], "visited": 5, "expanded": 1, "queue_max": 4}
+{"seed": 610026, "key": 124077, "distance": 1, "forward_distance": 1, "seconds": 3.609999998843705e-05, "path": [124077, 124079], "visited": 19, "expanded": 2, "queue_max": 17}
+{"seed": 610027, "key": 82579, "distance": 0, "forward_distance": 0, "seconds": 6.900000016685226e-06, "path": [82579], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610028, "key": 1292618, "distance": 3, "forward_distance": 3, "seconds": 0.000552300000208561, "path": [1292618, 1292613, 492613, 492614], "visited": 151, "expanded": 56, "queue_max": 95}
+{"seed": 610029, "key": 1632002, "distance": 4, "forward_distance": 4, "seconds": 0.009285700000191355, "path": [1632002, 1630002, 1620002, 2420002, 2420004], "visited": 1037, "expanded": 550, "queue_max": 487}
+{"seed": 610030, "key": 1620262, "distance": 1, "forward_distance": 1, "seconds": 7.089999985510076e-05, "path": [1620262, 1620264], "visited": 23, "expanded": 2, "queue_max": 21}
+{"seed": 610031, "key": 1608623, "distance": 4, "forward_distance": 4, "seconds": 0.002246499999955631, "path": [1608623, 1608618, 1608593, 8593, 8594], "visited": 309, "expanded": 143, "queue_max": 166}
+{"seed": 610032, "key": 946222, "distance": 2, "forward_distance": 2, "seconds": 0.0001952999998593441, "path": [946222, 146222, 146224], "visited": 42, "expanded": 20, "queue_max": 22}
+{"seed": 610033, "key": 478470, "distance": 11, "forward_distance": 11, "seconds": 0.07679849999999533, "path": [478470, 478465, 478365, 558365, 558366, 558346, 548346, 547846, 545346, 145346, 3145346, 3145349], "visited": 7186, "expanded": 6314, "queue_max": 1317}
+{"seed": 610034, "key": 438208, "distance": 4, "forward_distance": 4, "seconds": 0.00209860000018125, "path": [438208, 435708, 425708, 3425708, 3425709], "visited": 482, "expanded": 199, "queue_max": 284}
+{"seed": 610035, "key": 1270062, "distance": 3, "forward_distance": 3, "seconds": 0.0010827000000972475, "path": [1270062, 1430062, 630062, 630064], "visited": 246, "expanded": 109, "queue_max": 138}
+{"seed": 610036, "key": 3400018, "distance": 1, "forward_distance": 1, "seconds": 2.1699999933844083e-05, "path": [3400018, 3400019], "visited": 4, "expanded": 1, "queue_max": 3}
+{"seed": 610037, "key": 166590, "distance": 5, "forward_distance": 5, "seconds": 0.0006427000000712724, "path": [166590, 166790, 126790, 126390, 3126390, 3126394], "visited": 116, "expanded": 76, "queue_max": 40}
+{"seed": 610038, "key": 2200093, "distance": 2, "forward_distance": 2, "seconds": 0.0001305000000684231, "path": [2200093, 3000093, 3000094], "visited": 30, "expanded": 15, "queue_max": 15}
+{"seed": 610039, "key": 878550, "distance": 7, "forward_distance": 7, "seconds": 0.057196400000066205, "path": [878550, 876550, 876050, 886050, 986050, 1586050, 786050, 786054], "visited": 7272, "expanded": 4838, "queue_max": 2435}
+{"seed": 610040, "key": 601553, "distance": 1, "forward_distance": 1, "seconds": 2.2299999955066596e-05, "path": [601553, 601554], "visited": 2, "expanded": 1, "queue_max": 1}
+{"seed": 610041, "key": 673642, "distance": 7, "forward_distance": 7, "seconds": 0.002048300000069503, "path": [673642, 673637, 673612, 665612, 665212, 625212, 3625212, 3625214], "visited": 350, "expanded": 228, "queue_max": 134}
+{"seed": 610042, "key": 658203, "distance": 5, "forward_distance": 5, "seconds": 0.0022670999999263586, "path": [658203, 608203, 808203, 806203, 3806203, 3806204], "visited": 459, "expanded": 205, "queue_max": 254}
+{"seed": 610043, "key": 3606104, "distance": 0, "forward_distance": 0, "seconds": 7.899999900473631e-06, "path": [3606104], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610044, "key": 881938, "distance": 4, "forward_distance": 4, "seconds": 0.001032600000144157, "path": [881938, 881838, 881438, 2481438, 2481439], "visited": 249, "expanded": 109, "queue_max": 141}
+{"seed": 610045, "key": 3691263, "distance": 1, "forward_distance": 1, "seconds": 2.1900000092500704e-05, "path": [3691263, 3691264], "visited": 6, "expanded": 1, "queue_max": 5}
+{"seed": 610046, "key": 2520064, "distance": 0, "forward_distance": 0, "seconds": 6.600000006073969e-06, "path": [2520064], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610047, "key": 612663, "distance": 1, "forward_distance": 1, "seconds": 2.429999995001708e-05, "path": [612663, 612664], "visited": 13, "expanded": 1, "queue_max": 12}
+{"seed": 610048, "key": 3619918, "distance": 4, "forward_distance": 4, "seconds": 0.00019399999996494444, "path": [3619918, 3619913, 3619893, 3299893, 3299894], "visited": 40, "expanded": 22, "queue_max": 18}
+{"seed": 610049, "key": 776359, "distance": 0, "forward_distance": 0, "seconds": 6.4000000747910235e-06, "path": [776359], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610050, "key": 590214, "distance": 0, "forward_distance": 0, "seconds": 7.000000096013537e-06, "path": [590214], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610051, "key": 6304, "distance": 0, "forward_distance": 0, "seconds": 8.900000011635711e-06, "path": [6304], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610052, "key": 3021078, "distance": 1, "forward_distance": 1, "seconds": 3.140000012535893e-05, "path": [3021078, 3021079], "visited": 7, "expanded": 1, "queue_max": 6}
+{"seed": 610053, "key": 2107502, "distance": 3, "forward_distance": 3, "seconds": 0.0009385999999267369, "path": [2107502, 2157502, 3157502, 3157504], "visited": 220, "expanded": 99, "queue_max": 121}
+{"seed": 610054, "key": 1686082, "distance": 3, "forward_distance": 3, "seconds": 0.0007456999999249092, "path": [1686082, 1684082, 2484082, 2484084], "visited": 176, "expanded": 80, "queue_max": 97}
+{"seed": 610055, "key": 3402485, "distance": 10, "forward_distance": 10, "seconds": 0.007409699999925579, "path": [3402485, 3402480, 3402455, 3401955, 1801955, 1809455, 1839455, 2239455, 2239330, 639330, 639334], "visited": 1356, "expanded": 710, "queue_max": 650}
+{"seed": 610056, "key": 2030890, "distance": 3, "forward_distance": 3, "seconds": 0.00016619999996692059, "path": [2030890, 2031890, 3031890, 3031894], "visited": 47, "expanded": 18, "queue_max": 29}
+{"seed": 610057, "key": 2464188, "distance": 1, "forward_distance": 1, "seconds": 2.390000008745119e-05, "path": [2464188, 2464189], "visited": 8, "expanded": 1, "queue_max": 7}
+{"seed": 610058, "key": 1633340, "distance": 8, "forward_distance": 8, "seconds": 0.0036777999998776068, "path": [1633340, 1633345, 1633370, 1634620, 1639620, 39620, 39870, 639870, 639874], "visited": 412, "expanded": 333, "queue_max": 94}
+{"seed": 610059, "key": 24092, "distance": 1, "forward_distance": 1, "seconds": 4.359999979897111e-05, "path": [24092, 24094], "visited": 24, "expanded": 2, "queue_max": 22}
+{"seed": 610060, "key": 912303, "distance": 2, "forward_distance": 2, "seconds": 0.0002523999999084481, "path": [912303, 3912303, 3912304], "visited": 62, "expanded": 27, "queue_max": 36}
+{"seed": 610061, "key": 1500063, "distance": 2, "forward_distance": 2, "seconds": 0.00035609999986263574, "path": [1500063, 700063, 700064], "visited": 113, "expanded": 38, "queue_max": 75}
+{"seed": 610062, "key": 926472, "distance": 7, "forward_distance": 7, "seconds": 0.0024290000001201406, "path": [926472, 926497, 956497, 956496, 1436496, 1436486, 636486, 636489], "visited": 340, "expanded": 234, "queue_max": 107}
+{"seed": 610063, "key": 858823, "distance": 2, "forward_distance": 2, "seconds": 0.0002764999999271822, "path": [858823, 58823, 58824], "visited": 51, "expanded": 23, "queue_max": 30}
+{"seed": 610064, "key": 807837, "distance": 3, "forward_distance": 3, "seconds": 0.0025689999999940483, "path": [807837, 807832, 7832, 7834], "visited": 709, "expanded": 195, "queue_max": 514}
+{"seed": 610065, "key": 1025479, "distance": 0, "forward_distance": 0, "seconds": 7.699999969190685e-06, "path": [1025479], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610066, "key": 1621648, "distance": 3, "forward_distance": 3, "seconds": 0.0002666000000317581, "path": [1621648, 1621643, 21643, 21644], "visited": 56, "expanded": 27, "queue_max": 29}
+{"seed": 610067, "key": 901623, "distance": 3, "forward_distance": 3, "seconds": 0.00016870000013113895, "path": [901623, 901123, 2501123, 2501124], "visited": 31, "expanded": 18, "queue_max": 14}
+{"seed": 610068, "key": 3616498, "distance": 4, "forward_distance": 4, "seconds": 0.0010620000000471919, "path": [3616498, 3616493, 3616468, 3296468, 3296469], "visited": 229, "expanded": 107, "queue_max": 122}
+{"seed": 610069, "key": 1110052, "distance": 3, "forward_distance": 3, "seconds": 0.0024834000000737433, "path": [1110052, 1430052, 630052, 630054], "visited": 519, "expanded": 190, "queue_max": 331}
+{"seed": 610070, "key": 2037503, "distance": 2, "forward_distance": 2, "seconds": 0.0002865000001293083, "path": [2037503, 3037503, 3037504], "visited": 8, "expanded": 4, "queue_max": 4}
+{"seed": 610071, "key": 3680393, "distance": 1, "forward_distance": 1, "seconds": 2.4599999960628338e-05, "path": [3680393, 3680394], "visited": 10, "expanded": 1, "queue_max": 9}
+{"seed": 610072, "key": 3668854, "distance": 0, "forward_distance": 0, "seconds": 6.900000016685226e-06, "path": [3668854], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610073, "key": 1248067, "distance": 5, "forward_distance": 5, "seconds": 0.0009310999998888292, "path": [1248067, 1248062, 1248037, 928037, 128037, 128039], "visited": 125, "expanded": 102, "queue_max": 42}
+{"seed": 610074, "key": 2523334, "distance": 0, "forward_distance": 0, "seconds": 7.699999969190685e-06, "path": [2523334], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610075, "key": 988821, "distance": 4, "forward_distance": 4, "seconds": 0.002415400000018053, "path": [988821, 988921, 1588921, 788921, 788924], "visited": 443, "expanded": 179, "queue_max": 264}
+{"seed": 610076, "key": 2353698, "distance": 4, "forward_distance": 4, "seconds": 0.0004593999999542575, "path": [2353698, 2353693, 2353673, 753673, 753674], "visited": 60, "expanded": 48, "queue_max": 28}
+{"seed": 610077, "key": 3625024, "distance": 0, "forward_distance": 0, "seconds": 6.900000016685226e-06, "path": [3625024], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610078, "key": 840273, "distance": 3, "forward_distance": 3, "seconds": 0.002039100000047256, "path": [840273, 840268, 40268, 40269], "visited": 519, "expanded": 149, "queue_max": 370}
+{"seed": 610079, "key": 3030154, "distance": 0, "forward_distance": 0, "seconds": 8.600000001024455e-06, "path": [3030154], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610080, "key": 1239250, "distance": 4, "forward_distance": 4, "seconds": 0.00041539999983797316, "path": [1239250, 1239875, 1439875, 639875, 639879], "visited": 62, "expanded": 31, "queue_max": 31}
+{"seed": 610081, "key": 3030254, "distance": 0, "forward_distance": 0, "seconds": 1.1400000175854075e-05, "path": [3030254], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610082, "key": 1020166, "distance": 5, "forward_distance": 5, "seconds": 0.014504799999940587, "path": [1020166, 1020161, 988161, 828161, 28161, 28164], "visited": 1987, "expanded": 1157, "queue_max": 843}
+{"seed": 610083, "key": 1767425, "distance": 5, "forward_distance": 5, "seconds": 0.002592600000070888, "path": [1767425, 1767435, 1765835, 1605835, 2405835, 2405839], "visited": 437, "expanded": 262, "queue_max": 176}
+{"seed": 610084, "key": 933684, "distance": 0, "forward_distance": 0, "seconds": 1.1099999937869143e-05, "path": [933684], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610085, "key": 1150226, "distance": 4, "forward_distance": 4, "seconds": 0.003557799999953204, "path": [1150226, 1150126, 1550126, 750126, 750129], "visited": 773, "expanded": 352, "queue_max": 424}
+{"seed": 610086, "key": 116163, "distance": 1, "forward_distance": 1, "seconds": 2.9399999903034768e-05, "path": [116163, 116164], "visited": 6, "expanded": 1, "queue_max": 5}
+{"seed": 610087, "key": 1079106, "distance": 7, "forward_distance": 7, "seconds": 0.004671700000017154, "path": [1079106, 1079186, 1080466, 1080786, 1080781, 920781, 120781, 120784], "visited": 474, "expanded": 406, "queue_max": 113}
+{"seed": 610088, "key": 229440, "distance": 11, "forward_distance": 11, "seconds": 0.010136699999975463, "path": [229440, 227440, 727440, 2727440, 2727455, 2727515, 2707515, 2657515, 2657355, 2907355, 3907355, 3907359], "visited": 1228, "expanded": 1021, "queue_max": 207}
+{"seed": 610089, "key": 254, "distance": 0, "forward_distance": 0, "seconds": 1.9800000018221908e-05, "path": [254], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610090, "key": 163210, "distance": 4, "forward_distance": 4, "seconds": 0.0025118000000929896, "path": [163210, 163270, 163510, 483510, 483514], "visited": 433, "expanded": 229, "queue_max": 204}
+{"seed": 610091, "key": 1267660, "distance": 7, "forward_distance": 7, "seconds": 0.00617170000009537, "path": [1267660, 1227660, 1227960, 1237960, 1277960, 1437960, 637960, 637964], "visited": 779, "expanded": 605, "queue_max": 184}
+{"seed": 610092, "key": 2154378, "distance": 1, "forward_distance": 1, "seconds": 2.5899999855028e-05, "path": [2154378, 2154379], "visited": 4, "expanded": 1, "queue_max": 3}
+{"seed": 610093, "key": 121879, "distance": 0, "forward_distance": 0, "seconds": 7.3999999585794285e-06, "path": [121879], "visited": 1, "expanded": 0, "queue_max": 1}
+{"seed": 610094, "key": 80208, "distance": 1, "forward_distance": 1, "seconds": 5.329999999048596e-05, "path": [80208, 80209], "visited": 13, "expanded": 1, "queue_max": 12}
+{"seed": 610095, "key": 1606495, "distance": 4, "forward_distance": 4, "seconds": 0.011317200000121375, "path": [1606495, 1606490, 1606465, 6465, 6469], "visited": 2387, "expanded": 884, "queue_max": 1504}
+{"seed": 610096, "key": 1637330, "distance": 8, "forward_distance": 8, "seconds": 0.024926499999992302, "path": [1637330, 1637370, 1637570, 1701570, 1701573, 1669573, 1669473, 2469473, 2469474], "visited": 4599, "expanded": 2159, "queue_max": 2440}
+{"seed": 610097, "key": 630293, "distance": 1, "forward_distance": 1, "seconds": 2.7499999987412593e-05, "path": [630293, 630294], "visited": 10, "expanded": 1, "queue_max": 9}
+{"seed": 610098, "key": 1400018, "distance": 2, "forward_distance": 2, "seconds": 0.000969299999951545, "path": [1400018, 600018, 600019], "visited": 188, "expanded": 59, "queue_max": 131}
+{"seed": 610099, "key": 3151254, "distance": 0, "forward_distance": 0, "seconds": 8.50000014906982e-06, "path": [3151254], "visited": 1, "expanded": 0, "queue_max": 1}
