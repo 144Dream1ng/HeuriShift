@@ -1,0 +1,10 @@
+complexity,loss,equation
+1,14.340078,6.240207
+3,13.852439,x42 + 5.4392543
+5,13.852381,"max(x2, x42 + 5.406802)"
+11,10.215047,"abs(abs(max(abs(x37) + x37, x10)) - abs(x0))"
+16,10.214519,"max(max(max(abs(abs(x37) + x37), x10), x24 + x10), x46) - abs(x0)"
+18,10.173352,"max(max(max(abs(abs(x37)) + x37, abs(x10)), x24 + abs(-1.4590662)), x46) - abs(x0)"
+19,10.1718645,"max(max(abs(max(abs(abs(x37 + x37)), x10)), (x24 + x10) + x10), x46) - abs(x0)"
+29,9.981366,"abs(max(max(abs(max(x0, max(abs(max(abs(abs(x37 + x37)), x10)), x10 + min(x68, x1))) - abs(x0)), x24) + x10, x46) - x0)"
+251,9.874829,"abs(max(abs(max(abs(max(abs(abs((x37 + abs(x37)) + x10)) - sqrtabs(max(0.3187036, max(max(min(x0, abs(max(abs(x37), x10) + x24)), x21), sqrtabs(max(x49, x65))))), max(abs(x37 + sqrtabs(x37)), max(max(abs(max(abs(sqrtabs(max(min(x37, x37), x21))), x16) + sqrtabs(x21)) - max(0.38309133, max(sqrtabs(max(min(x0, abs(max(abs(x37), x10))), x21)), sqrtabs(x21))), x37), max(x24, x16))))), max(x46, x16))), max(max(max(abs(max(abs(max(x21, max(max(abs(abs(abs(max(abs(x37), x16) + abs(x37)) - sqrtabs(max(max(0.3187036, max(min(x0, abs(max(abs(x37), x10 + x24))), sqrtabs(max(x49, x65)))), x21)))), max(abs(abs(x24 + x37)), max(abs(max(max(abs(min(x37, x37)), x16), sqrtabs(x21)) + abs(x37)), x37) - max(max(0.38309133, max(sqrtabs(max(max(0.4984966, max(min(x0, min(x0, x37)), sqrtabs(x21))), x21)), sqrtabs(x21))), max(x24, x16)))), max(x46, x16)))) - 0.99628276, sqrtabs(min(max(min(x0, max(abs(x37) + x24, x10)), sqrtabs(x21)), x21)))), max(abs(max(max(min(abs(abs(max(abs(x37), x16) + abs(x37))), max(0.4984966, max(max(min(x0, x37), sqrtabs(x21)), max(min(0.38309133, abs(max(abs(x37), x10))), x21)))), max(sqrtabs(max(min(x0, max(abs(abs(sqrtabs(x21)) + x21), x10)), x21)), sqrtabs(x21))), max(x24, abs(x16)))), abs(x21)) - (x24 + max(x21, abs(x10)))), max(abs(x16 + x21), x21)), x16))) - x0"

@@ -1,0 +1,4 @@
+complexity,loss,equation
+1,14.327152,6.0963054
+11,14.194952,(x50 + ((x2 - 0.4773186) + (x37 + 1.3976017))) * 1.0598987
+25,14.145872,"abs(max(0.12019237, max(abs(x47) + x29, abs(abs(sqrtabs(square(abs(x41))) + sqrtabs(abs(square(x41)) + 1.2101363))) - sqrtabs(square(x29)))))"

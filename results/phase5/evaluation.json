@@ -1,0 +1,15 @@
+{
+  "split": "validation",
+  "selection": "minimum component mean MAE",
+  "ties": [
+    "complexity",
+    "equation"
+  ],
+  "rounding": "nonnegative half up, goals forced to zero",
+  "sha256": {
+    "sr_evaluate.py": "3cc5a26c5dd09da34843e99111c3a6b410ea7c53b1e9f463f6abb79727bac3f7",
+    "sr_formula.py": "972b02d319f42ebec563cad23959eee422290403cdd60f0ad3a8de54616651e0",
+    "sr_features.py": "ba4634fd4030d4e56a066e317d496785dd97de41538e8aa1a9dc852e731fbd7a",
+    "solvers.py": "ed45dcef71f604536ee512b080485d409196fb1268fc0571036724fb67fc5ed7"
+  }
+}

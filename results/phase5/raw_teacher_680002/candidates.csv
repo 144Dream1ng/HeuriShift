@@ -1,0 +1,16 @@
+complexity,loss,equation
+1,14.327107,6.1495357
+3,14.2902355,x45 - -1.4377465
+4,14.235953,square(-2.9402983) - x25
+5,13.809353,(x42 + x42) + 4.609411
+10,9.392036,"(abs(5.029911 - x0) * max(x2, 1.4672396)) + x2"
+24,9.375566,"(abs(abs(sqrtabs(square(sqrtabs(square(sqrtabs(sqrtabs(abs(x29 + -4.0311894) + x20)) + x37))))) - x0) * max(x2, 1.3125325)) + 1.3125325"
+32,9.302639,"abs(abs(sqrtabs(square(sqrtabs(square(square(sqrtabs(abs(x37 + -4.0311894) + sqrtabs(sqrtabs(sqrtabs(square(square(square(x2) + x37)))) - x0))) + x37)))) - x0) * max(x2, 1.3125325))"
+35,9.227889,"abs(sqrtabs(square(sqrtabs(square(sqrtabs(square(sqrtabs(abs(x37 + -4.0311894) + (sqrtabs(square(sqrtabs(square(sqrtabs(square(sqrtabs(-4.0311894))) + x37)))) - x0)))) + x37)))) - x0) * max(abs(logabs1(x46)), 1.3125325)"
+38,9.210427,"abs(sqrtabs(square(square(sqrtabs(sqrtabs(abs(x37 + -4.0311894) + (sqrtabs(sqrtabs(square(square(sqrtabs(square(sqrtabs(abs(x37 + x37) + x20))) + x37)))) - x0)))) + x37)) - x0) * max(abs(logabs1(x46)), 1.3125325)"
+45,9.198793,"abs(sqrtabs(square(sqrtabs(square(sqrtabs(square(sqrtabs(abs(x37 + -4.0311894) + (sqrtabs(square(sqrtabs(square(sqrtabs(sqrtabs(square(sqrtabs(sqrtabs(square((abs(x37) + x37) + x20))) + x37))) + x37)))) - x0)))) + x37)))) - x0) * max(abs(logabs1(x46)), 1.3125325)"
+48,9.194791,"abs(sqrtabs(square(sqrtabs(square(sqrtabs(square(sqrtabs(abs(x37 + -4.0311894) + (sqrtabs(square(sqrtabs(square(sqrtabs(square(sqrtabs(abs(x37 + sqrtabs(square(sqrtabs(abs(x37 + x37) + x20)))) + x20))) + x37)))) - x0)))) + x37)))) - x0) * max(abs(logabs1(x46)), 1.3125325)"
+54,9.1743555,"(max(x52, square(abs(sqrtabs(sqrtabs(square((logabs1(x37 + -11.295366) - sqrtabs(min(x2, abs(x37 + 3.8057427)))) + (abs(square(sqrtabs(x37 + -3.727261))) + x37))))))) - x0) * max((x37 + abs(logabs1(min(x2, x37 + 1.7971802)))) / x37, logabs1(sqrtabs(((x37 + 3.0653517) + abs(x37)) + abs(x37))))"
+56,9.155494,"max(x52, abs(sqrtabs(square(square(sqrtabs(x37 + (sqrtabs(logabs1(sqrtabs((x37 + -3.945889) + logabs1(abs(max(x8, x0 - -3.3495493))))) * min(x2, x37)) + sqrtabs(square(abs(x37 + -3.8683398)))))))) - x0)) * max((x37 + -3.9482322) + x2, abs(logabs1((x37 + abs(x48)) + abs(square(sqrtabs(sqrtabs(sqrtabs(x2))))))))"
+66,9.118447,"max(x52, max((x8 + -7.4468517) + sqrtabs(min(logabs1(x2), abs(x37) + -2.1473746)), logabs1(sqrtabs(x37 + -6.384488) + sqrtabs(sqrtabs(abs(square(sqrtabs(square(square(x37))))))))) * abs(sqrtabs(square(square(sqrtabs((sqrtabs(logabs1(sqrtabs(abs(x22 + -1.514394) + max(x0 - abs(x37), -2.796144))) - min(x2, max(x37, x16))) + square(abs(sqrtabs(x37 + -3.7614732)))) + x37)))) - x0))"
+90,9.104809,"0.6520915 + ((square(sqrtabs(sqrtabs(square(square(sqrtabs(abs(x37 + -3.9482322) + sqrtabs(logabs1(abs(x37 + -3.9482322) + sqrtabs(logabs1(x0) - min(x2, max(x16, -3.6846752)))) - max(min(x2, x16), -3.6846752)))) + x37)))) - abs(x0)) * max(x2, abs(sqrtabs(logabs1((x37 + 6.0104713) + sqrtabs(sqrtabs(sqrtabs(square(square(square(sqrtabs(abs((x37 + -3.3495493) + ((x37 + min(x2, x16)) + (sqrtabs(square(sqrtabs(square(sqrtabs(square(abs(x24))) + x37)))) - sqrtabs(logabs1(min(x2, x16) * x10)))))) + x37))) - x0))))))))"

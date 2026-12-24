@@ -1,0 +1,15 @@
+complexity,loss,equation
+1,14.329111,6.0714726
+3,7.3825135,x3 + x2
+5,6.3083873,(x3 + 0.9317021) + x2
+7,6.156912,"x3 + max(x0, x2 + 0.63627803)"
+9,5.904877,"((x3 + min(x3, 2.2490227)) + x2) * 0.8742326"
+19,5.5339837,"abs(max(x2, abs(min(x3 + max(x3, abs(x2)), x6 + sqrtabs(min(x2, x2))) + x4)))"
+23,5.509387,"max(abs(x3), x4 + min(abs(x3 + max(x3, x2)), abs(min(x6 + sqrtabs(x0), (x3 + -0.6960838) + x6))))"
+25,5.485263,"max(abs(x3), x4 + min(abs(x3 + max(x3, x2)), abs(min(x6 + sqrtabs(min(x6, x6)), (x3 + -0.6960838) + x6))))"
+28,5.4409924,"abs(max(abs(max(min(x3 + max(x3, abs(x2)), x6 + sqrtabs(x0)) + (logabs1(min(-0.6960838, x4)) + min(0.71788645, x0)), min(x0, x4))), x2))"
+31,5.401337,"abs(max(x2, min(abs(x3 + max(x3, x2)), x6 + sqrtabs(x3))) + min(min(3.0824926, max(logabs1(-0.6960838 + logabs1(-2.7590215)), 0.36978227)) + 0.71788645, abs(max(x3, x0))))"
+40,5.3979487,"abs(max(x2, min(abs(x3 + max(x3, x2)), x6 + sqrtabs(abs(max(sqrtabs(0.43107733), min(x6, 0.36978227) + min(3.0824926, x0))))) + abs(min(min(3.0824926, max(-0.6960838 + logabs1(x4), 0.36978227) + 0.71788645), max(x3, x0)))))"
+49,5.367314,"abs(max(x2, min(abs(x3 + max(x3, x2)), x6 + sqrtabs(abs(logabs1(-2.7590215) * min(min(max(0.36978227, max(min(x3, max(x6, x2)), min(0.71788645, 0.36978227))), x0), x2)))) + min(min(3.0824926, max(logabs1(-0.6960838 + logabs1(-2.7590215)), 0.36978227)) + 0.71788645, abs(max(x3, x0)))))"
+57,5.3538685,"abs(abs(max(min(abs(x3 + max(x3, x2)), x6 + min(logabs1(max(min(min(x6 + 3.0053303, -0.6816276), x0), min(x3, max(x6 * x2, 0.73550916)))), abs(max(x2, min(min(1.1433344, x3 + 0.4995325), x3 / 0.5088337)) * x2))), x2)) + min(min(2.0065606, max(x3, 0.14653479)) + -0.7326262, abs(max(x3, x0))))"
+154,5.2669516,"abs(abs(max(x2, min(x3 + abs(max(x3, x2)), (min(x2, min((max(abs(x3) + min(max(x3, min(max(x0, abs(x0)), x6 - min(x0, x4))), sqrtabs(min(max(x3, min(x6, max(x2, x2) * 0.5336054) + max(4.0424743, max(x3, min(max(abs(max(0.32151815, min(sqrtabs(x2), max(x2, x2)))), x6), x0)))), abs(x6))) - 2.608884), 0.6211458) / (min(max(x3, x6), x6) + 4.7164125)) + (x4 * x5), x4 * min(max(x5, min(x0, x0) * x3), x4))) * abs(x0)) + x6)) + min(min(2.522973, max(min(min(max(x3, 0.96741164), (sqrtabs(max(x3, min(x6 + max(4.0043736, max(x3, min(min(max(x0, min(abs(sqrtabs(x2)), max(x2, x2))), x6), x0))), abs(x6)))) - (max(-0.5560614, min(x0, x6)) + -0.92270017)) + -0.54659015), min(max(6.673594, x6), x6)), 0.52064383) + logabs1(x4)), max(min(x0, x6), min(x3, x5)))))"

@@ -1,0 +1,177 @@
+{
+  "inputs": {
+    "data": "6bae20a0f98ea660a9aea4d3f22ddc06498e8491b0431e10d6ca34a00a995a4c",
+    "teacher": "134302a29072344a5ff018685f86f5c2c50ff356fc40539df05d2ff3661c3fc1",
+    "features": "ba4634fd4030d4e56a066e317d496785dd97de41538e8aa1a9dc852e731fbd7a",
+    "script": "1be5d72d975bd2b8797ab575540d09d05ef760f0b243e35669aa73e64abef3b2",
+    "training": 139750,
+    "validation": 631923,
+    "arrays": {
+      "direct.npy": "90aeff573c21efac2d2d030924a6a476cba461c449d44576d46282037e7845f9",
+      "ids.npy": "641c43993c88aaadfba20faf992260950e4bac232e58bbffb6df4e5254fe92cf",
+      "teacher.npy": "5894654b6a8ac08f2c19e101b77f2555ef5535d8e1f19dc17c38c618d17752ef",
+      "train.npy": "b093a34b0a7adb7985ab693f842c2116dcc69e0fc34c13f81d341d7fe84b2a3e",
+      "validation.npy": "bfd498ca7c6633592b8a962aad54a9be47bfcc764b7ca6c500e5b0b50cdfda3a",
+      "validation_ids.npy": "45f491e1cecaf1ce8e2fc057511bcdce03dc447200f48c93cdc41639085d599d"
+    }
+  },
+  "seconds_per_fit": 360,
+  "schedule": [
+    [
+      "designed",
+      "direct",
+      680000
+    ],
+    [
+      "raw",
+      "direct",
+      680000
+    ],
+    [
+      "combined",
+      "direct",
+      680000
+    ],
+    [
+      "designed",
+      "teacher",
+      680000
+    ],
+    [
+      "raw",
+      "teacher",
+      680000
+    ],
+    [
+      "combined",
+      "teacher",
+      680000
+    ],
+    [
+      "combined",
+      "direct",
+      680001
+    ],
+    [
+      "raw",
+      "direct",
+      680001
+    ],
+    [
+      "designed",
+      "teacher",
+      680001
+    ],
+    [
+      "raw",
+      "teacher",
+      680001
+    ],
+    [
+      "combined",
+      "teacher",
+      680001
+    ],
+    [
+      "designed",
+      "direct",
+      680001
+    ],
+    [
+      "raw",
+      "direct",
+      680002
+    ],
+    [
+      "combined",
+      "direct",
+      680002
+    ],
+    [
+      "designed",
+      "direct",
+      680002
+    ],
+    [
+      "combined",
+      "teacher",
+      680002
+    ],
+    [
+      "raw",
+      "teacher",
+      680002
+    ],
+    [
+      "designed",
+      "teacher",
+      680002
+    ],
+    [
+      "designed",
+      "direct",
+      680003
+    ],
+    [
+      "combined",
+      "teacher",
+      680003
+    ],
+    [
+      "combined",
+      "direct",
+      680003
+    ],
+    [
+      "designed",
+      "teacher",
+      680003
+    ],
+    [
+      "raw",
+      "teacher",
+      680003
+    ],
+    [
+      "raw",
+      "direct",
+      680003
+    ],
+    [
+      "designed",
+      "direct",
+      680004
+    ],
+    [
+      "designed",
+      "teacher",
+      680004
+    ],
+    [
+      "combined",
+      "teacher",
+      680004
+    ],
+    [
+      "combined",
+      "direct",
+      680004
+    ],
+    [
+      "raw",
+      "direct",
+      680004
+    ],
+    [
+      "raw",
+      "teacher",
+      680004
+    ]
+  ],
+  "pysr": "2.7.3",
+  "julia": "1.11.9",
+  "hashes": {
+    "sr_experiment.py": "b503d410a7501394c73449e1b97149395040317e88be2c5a72a518dfbff34c43",
+    "sr_fit.py": "f1e48c82d238b2d70e03f8534577ebf817bf46ad77a3154107b3f0d2eacee6cf"
+  }
+}

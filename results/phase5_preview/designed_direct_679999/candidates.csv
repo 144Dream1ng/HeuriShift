@@ -1,0 +1,14 @@
+complexity,loss,equation
+1,14.025689,6.1602793
+2,14.001134,square(-2.4563532)
+3,8.523478,x3 - -3.9765625
+4,7.1453595,x2 + abs(x3)
+7,7.114643,"max(x2, x3 + x3) + x4"
+9,6.577061,"x4 + (max(x2, x2 + x3) + x4)"
+10,6.200868,abs(sqrtabs(x3)) + (x3 + sqrtabs(x2 + x3))
+12,5.9459777,abs(sqrtabs(x2 + x3)) + (x3 + sqrtabs(x2 + x3))
+15,5.7997923,sqrtabs(abs(x2 + sqrtabs(x2 + x3))) + (x3 + sqrtabs(x2 + x3))
+16,5.633456,"max(sqrtabs(sqrtabs(x2 + x3) + x2) + (x3 + sqrtabs(max(x2, x3))), 0.9727073)"
+20,5.613861,"max(x2, max(abs(sqrtabs(sqrtabs(x2 + x3) + x2) + (x3 + sqrtabs(max(x2, x3)))), sqrtabs(-0.36631978)))"
+24,5.6136026,"max(x2, max(sqrtabs(sqrtabs((sqrtabs(x3) + x2) + (x2 + x3)) + x2) + abs(x3 + sqrtabs(max(x3, x2))), 0.39919508))"
+25,5.6032953,"max(abs(x3), max(sqrtabs(sqrtabs((sqrtabs(x3) + x2) + (x2 + x3)) + x2) + abs(x3 + sqrtabs(max(x3, x2))), 0.60524356))"
