@@ -1,0 +1,1088 @@
+{
+  "data_sha256": "6bae20a0f98ea660a9aea4d3f22ddc06498e8491b0431e10d6ca34a00a995a4c",
+  "cpu": "i5-12450H",
+  "platform": "win32",
+  "split": "test",
+  "components": 100,
+  "excluded": [
+    "630005",
+    "630083",
+    "630237",
+    "630261",
+    "630282",
+    "630358",
+    "630366",
+    "630482",
+    "630572",
+    "630613",
+    "630691",
+    "630781",
+    "630933"
+  ],
+  "n": 87,
+  "starts": [
+    {
+      "panel": "max",
+      "seed": 630021,
+      "key": 140100558,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630021,
+      "key": 97902528,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630051,
+      "key": 39526591,
+      "distance": 6
+    },
+    {
+      "panel": "random",
+      "seed": 630051,
+      "key": 70777096,
+      "distance": 5
+    },
+    {
+      "panel": "max",
+      "seed": 630054,
+      "key": 53900003,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630054,
+      "key": 153912533,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630071,
+      "key": 24494123,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630071,
+      "key": 105994588,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630075,
+      "key": 65986967,
+      "distance": 6
+    },
+    {
+      "panel": "random",
+      "seed": 630075,
+      "key": 101236313,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630079,
+      "key": 68908987,
+      "distance": 19
+    },
+    {
+      "panel": "random",
+      "seed": 630079,
+      "key": 54558611,
+      "distance": 4
+    },
+    {
+      "panel": "max",
+      "seed": 630087,
+      "key": 137504077,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630087,
+      "key": 131358138,
+      "distance": 3
+    },
+    {
+      "panel": "max",
+      "seed": 630102,
+      "key": 88402181,
+      "distance": 7
+    },
+    {
+      "panel": "random",
+      "seed": 630102,
+      "key": 72707277,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630110,
+      "key": 83803488,
+      "distance": 5
+    },
+    {
+      "panel": "random",
+      "seed": 630110,
+      "key": 148888358,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630125,
+      "key": 37242582,
+      "distance": 8
+    },
+    {
+      "panel": "random",
+      "seed": 630125,
+      "key": 37492683,
+      "distance": 6
+    },
+    {
+      "panel": "max",
+      "seed": 630145,
+      "key": 18407650,
+      "distance": 9
+    },
+    {
+      "panel": "random",
+      "seed": 630145,
+      "key": 64333377,
+      "distance": 3
+    },
+    {
+      "panel": "max",
+      "seed": 630148,
+      "key": 97506753,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630148,
+      "key": 128779273,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630161,
+      "key": 41476907,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630161,
+      "key": 148857623,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630177,
+      "key": 49649795,
+      "distance": 5
+    },
+    {
+      "panel": "random",
+      "seed": 630177,
+      "key": 78930563,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630178,
+      "key": 151067283,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630178,
+      "key": 151092283,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630188,
+      "key": 94652082,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630188,
+      "key": 155501957,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630200,
+      "key": 40058052,
+      "distance": 5
+    },
+    {
+      "panel": "random",
+      "seed": 630200,
+      "key": 41636177,
+      "distance": 5
+    },
+    {
+      "panel": "max",
+      "seed": 630212,
+      "key": 2537862,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630212,
+      "key": 29162862,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630214,
+      "key": 1211383,
+      "distance": 10
+    },
+    {
+      "panel": "random",
+      "seed": 630214,
+      "key": 248428,
+      "distance": 4
+    },
+    {
+      "panel": "max",
+      "seed": 630217,
+      "key": 149288062,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630217,
+      "key": 149288688,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630235,
+      "key": 74431455,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630235,
+      "key": 122914702,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630245,
+      "key": 106029173,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630245,
+      "key": 99966668,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630252,
+      "key": 140530096,
+      "distance": 8
+    },
+    {
+      "panel": "random",
+      "seed": 630252,
+      "key": 141780996,
+      "distance": 7
+    },
+    {
+      "panel": "max",
+      "seed": 630296,
+      "key": 68322405,
+      "distance": 12
+    },
+    {
+      "panel": "random",
+      "seed": 630296,
+      "key": 7776750,
+      "distance": 7
+    },
+    {
+      "panel": "max",
+      "seed": 630309,
+      "key": 60625202,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630309,
+      "key": 124687903,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630310,
+      "key": 60203612,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630310,
+      "key": 153953617,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630320,
+      "key": 98296578,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630320,
+      "key": 132674578,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630328,
+      "key": 149250592,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630328,
+      "key": 153954372,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630329,
+      "key": 60210223,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630329,
+      "key": 61457718,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630362,
+      "key": 79912982,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630362,
+      "key": 148665983,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630368,
+      "key": 108659977,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630368,
+      "key": 109051227,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630404,
+      "key": 67196903,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630404,
+      "key": 129778278,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630424,
+      "key": 68204072,
+      "distance": 5
+    },
+    {
+      "panel": "random",
+      "seed": 630424,
+      "key": 105455037,
+      "distance": 4
+    },
+    {
+      "panel": "max",
+      "seed": 630437,
+      "key": 64037952,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630437,
+      "key": 128076727,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630468,
+      "key": 43590738,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630468,
+      "key": 61632053,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630492,
+      "key": 131372,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630492,
+      "key": 7209483,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630498,
+      "key": 96867503,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630498,
+      "key": 117180098,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630499,
+      "key": 96512102,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630499,
+      "key": 96524602,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630500,
+      "key": 93537885,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630500,
+      "key": 155991997,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630533,
+      "key": 58857773,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630533,
+      "key": 85102768,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630538,
+      "key": 28259950,
+      "distance": 7
+    },
+    {
+      "panel": "random",
+      "seed": 630538,
+      "key": 52356868,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630549,
+      "key": 54813203,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630549,
+      "key": 86063203,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630558,
+      "key": 101288695,
+      "distance": 10
+    },
+    {
+      "panel": "random",
+      "seed": 630558,
+      "key": 65366261,
+      "distance": 9
+    },
+    {
+      "panel": "max",
+      "seed": 630562,
+      "key": 30372950,
+      "distance": 20
+    },
+    {
+      "panel": "random",
+      "seed": 630562,
+      "key": 38176075,
+      "distance": 19
+    },
+    {
+      "panel": "max",
+      "seed": 630566,
+      "key": 15573705,
+      "distance": 14
+    },
+    {
+      "panel": "random",
+      "seed": 630566,
+      "key": 60510498,
+      "distance": 3
+    },
+    {
+      "panel": "max",
+      "seed": 630589,
+      "key": 140937597,
+      "distance": 7
+    },
+    {
+      "panel": "random",
+      "seed": 630589,
+      "key": 102482522,
+      "distance": 4
+    },
+    {
+      "panel": "max",
+      "seed": 630591,
+      "key": 66304283,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630591,
+      "key": 131166172,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630609,
+      "key": 47181681,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630609,
+      "key": 86892183,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630610,
+      "key": 31502112,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630610,
+      "key": 153362052,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630612,
+      "key": 68190572,
+      "distance": 5
+    },
+    {
+      "panel": "random",
+      "seed": 630612,
+      "key": 130217143,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630647,
+      "key": 41405335,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630647,
+      "key": 41605463,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630650,
+      "key": 41280122,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630650,
+      "key": 5030123,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630665,
+      "key": 67021377,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630665,
+      "key": 68606397,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630666,
+      "key": 47692360,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630666,
+      "key": 147954982,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630667,
+      "key": 67680923,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630667,
+      "key": 99670402,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630680,
+      "key": 105302050,
+      "distance": 7
+    },
+    {
+      "panel": "random",
+      "seed": 630680,
+      "key": 130027078,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630690,
+      "key": 24600233,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630690,
+      "key": 149975583,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630693,
+      "key": 97001623,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630693,
+      "key": 97071623,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630708,
+      "key": 84151878,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630708,
+      "key": 131183127,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630725,
+      "key": 24391008,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630725,
+      "key": 110328508,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630726,
+      "key": 84655027,
+      "distance": 6
+    },
+    {
+      "panel": "random",
+      "seed": 630726,
+      "key": 78334073,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630734,
+      "key": 75990251,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630734,
+      "key": 90990272,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630736,
+      "key": 4195386,
+      "distance": 5
+    },
+    {
+      "panel": "random",
+      "seed": 630736,
+      "key": 128957882,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630755,
+      "key": 61550272,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630755,
+      "key": 30300267,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630760,
+      "key": 88536272,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630760,
+      "key": 26036267,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630770,
+      "key": 54940022,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630770,
+      "key": 25252638,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630800,
+      "key": 43125082,
+      "distance": 5
+    },
+    {
+      "panel": "random",
+      "seed": 630800,
+      "key": 43740232,
+      "distance": 5
+    },
+    {
+      "panel": "max",
+      "seed": 630820,
+      "key": 142662608,
+      "distance": 11
+    },
+    {
+      "panel": "random",
+      "seed": 630820,
+      "key": 104916008,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630836,
+      "key": 154402161,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630836,
+      "key": 156057158,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630844,
+      "key": 48240395,
+      "distance": 8
+    },
+    {
+      "panel": "random",
+      "seed": 630844,
+      "key": 88475385,
+      "distance": 3
+    },
+    {
+      "panel": "max",
+      "seed": 630853,
+      "key": 79534302,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630853,
+      "key": 154576303,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630855,
+      "key": 46024385,
+      "distance": 11
+    },
+    {
+      "panel": "random",
+      "seed": 630855,
+      "key": 136227986,
+      "distance": 3
+    },
+    {
+      "panel": "max",
+      "seed": 630863,
+      "key": 130662877,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630863,
+      "key": 136928523,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630879,
+      "key": 76104938,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630879,
+      "key": 153609287,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630886,
+      "key": 16511345,
+      "distance": 12
+    },
+    {
+      "panel": "random",
+      "seed": 630886,
+      "key": 15873401,
+      "distance": 5
+    },
+    {
+      "panel": "max",
+      "seed": 630910,
+      "key": 45792470,
+      "distance": 6
+    },
+    {
+      "panel": "random",
+      "seed": 630910,
+      "key": 96795498,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630920,
+      "key": 59537623,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630920,
+      "key": 123776153,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630927,
+      "key": 103910148,
+      "distance": 14
+    },
+    {
+      "panel": "random",
+      "seed": 630927,
+      "key": 99856453,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630949,
+      "key": 103919303,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630949,
+      "key": 119997428,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630956,
+      "key": 41493182,
+      "distance": 3
+    },
+    {
+      "panel": "random",
+      "seed": 630956,
+      "key": 86494082,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630957,
+      "key": 81790717,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 630957,
+      "key": 88590742,
+      "distance": 4
+    },
+    {
+      "panel": "max",
+      "seed": 630969,
+      "key": 140632237,
+      "distance": 6
+    },
+    {
+      "panel": "random",
+      "seed": 630969,
+      "key": 140659077,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 630981,
+      "key": 52603378,
+      "distance": 2
+    },
+    {
+      "panel": "random",
+      "seed": 630981,
+      "key": 152615878,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 630989,
+      "key": 94290052,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 630989,
+      "key": 96141738,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 631001,
+      "key": 96687903,
+      "distance": 1
+    },
+    {
+      "panel": "random",
+      "seed": 631001,
+      "key": 96690403,
+      "distance": 1
+    },
+    {
+      "panel": "max",
+      "seed": 631002,
+      "key": 64004812,
+      "distance": 4
+    },
+    {
+      "panel": "random",
+      "seed": 631002,
+      "key": 131378437,
+      "distance": 2
+    },
+    {
+      "panel": "max",
+      "seed": 631003,
+      "key": 138900695,
+      "distance": 7
+    },
+    {
+      "panel": "random",
+      "seed": 631003,
+      "key": 134706325,
+      "distance": 4
+    }
+  ],
+  "python": "3.12.4",
+  "numpy": "2.5.5",
+  "warmup": {
+    "panel": "max",
+    "seed": 630029,
+    "key": 53900408,
+    "distance": 2
+  },
+  "methods": [
+    "H2",
+    "H4",
+    "original",
+    "fast_h2",
+    "linear",
+    "fast_gp",
+    "single"
+  ],
+  "order_seed": 720000,
+  "repeats": 5
+}
