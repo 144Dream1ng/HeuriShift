@@ -1,4 +1,32 @@
-# 러시 아워 휴리스틱 연구
+# HeuriShift · 6×6 Rush Hour에서 A*의 탐색량과 실행 시간
+
+[최종 논문 PDF](output/pdf/HeuriShift.pdf) · [본문](PAPER.md) · [최종 평가 계획](PLAN_PHASE10.md) · [최종 분석표](results/phase10/summary.csv) · [탐색기 사용법](REPORT_NATIVE9.md)
+
+**실험을 종료했다.** 첫 평가에서 학습한 동점 수식은 최적화 H2보다 평균 확장 수를 5.6% 줄였지만 평균 시간은 11.0% 늘었다. 별도 생성한 자료의 최대 거리 851개에서 같은 C 구현의 이진 힙을 순환 큐로 바꾸자 평균 시간이 16.3% 줄었다. 경로와 확장 수는 동일했다. Python 힙 대비 평균 시간 비 20.03배에는 C 전환과 구현 변경이 함께 포함된다.
+
+## 최종 평가 자료와 검증
+
+사전 계획 98a14da → 신규 성분 및 측정 코드 3a8ef8f → 45,954회 측정 결과 2d03b3a 순으로 보존했다. 1,009개 중 중복 9개를 제외했다. 1,000개 고유 성분에 상태 6,710,127개가 있고, 모든 상태가 해결 상태인 성분 149개를 평가에서 제외했다. 최대 거리와 무작위 시작점은 각각 851개다. 두 시작점이 같은 9개 성분도 계획대로 유지했다.
+
+- [구성 및 시작점](results/phase10/components.json) · [중복 목록](results/phase10/duplicates.json) · [거리 원본](results/phase10/states.h5)
+- [공통 경로](results/phase10/paths.csv) · [반복별 측정](results/phase10/runs.csv) · [재표집 분석](final10.py) · [검산 코드](verify10.py)
+- [수식 탐색](REPORT_PHASE6_GP.md) · [첫 독립 평가](REPORT_PHASE7.md) · [증분 계산](REPORT_INCREMENTAL8.md) · [순환 큐](REPORT_NATIVE9.md)
+
+Python 3.12.4 프로젝트 가상환경에서 저장된 자료를 읽기만 하는 검증 명령은 다음과 같다. 독립 검산기는 같은 보드 자료형을 사용하고, 별도 격자 이웃 구현으로 경로를 확인한다. 최종 검증 시에는 1,702개 시작점에서 독립 정방향 BFS로 최단거리도 대조했다.
+
+~~~powershell
+.\.venv\Scripts\python verify10.py results/phase10
+.\.venv\Scripts\python -m unittest test_final10 -v
+~~~
+
+첫 명령은 851개 성분에서 C 순환 큐와 C 힙의 차이 −0.018038778ms와 95% 구간 [−0.029012164, −0.009910397]ms를 출력한다. 두 번째 명령은 저장한 HDF5와 성분 구성 및 최종 분석표를 대조한다. 전체 테스트는 native9.py로 라이브러리를 먼저 빌드하고 python -m unittest discover -q 로 실행한다. 라이브러리가 없으면 네이티브 차등 검사는 건너뛴다.
+
+데이터 생성기 cohort10.py와 측정 진입점 final10.py --measure는 기존 기록을 덮어쓰지 않도록 설계했다. 새 실험이 필요하면 별도 연구 폴더에서 새 표본과 계획을 사용한다. PDF는 Windows 맑은 고딕과 reportlab 5.2.0을 사용하며 python paper_pdf.py 로 다시 만든다.
+
+## 초기 연구 기록
+
+아래는 개발 당시의 단계별 기록이다. 최종 해석은 위 논문을 참조한다.
+
 
 ## 2026-12-17 · Phase 4 ResNet 회귀
 
